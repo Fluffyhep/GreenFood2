@@ -1,0 +1,503 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="GreenBite — свіжі та збалансовані обіди з доставкою у Чернівцях.">
+    <meta name="theme-color" content="#F8F6EF">
+
+    <title>GreenBite — Їж смачно. Живи збалансовано.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <a class="skip-link" href="#main-content">Перейти до вмісту</a>
+
+    <header class="header" id="top">
+        <nav class="navbar" aria-label="Головна навігація">
+
+            <a href="#top" class="logo" aria-label="GreenBite — на головну">
+                <img src="img/logo.png" alt="Логотип GreenBite: виделка з листком і слоган «Їж смачно. Живи збалансовано»">
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Відкрити меню навігації" aria-controls="site-nav" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="site-nav">
+                <li><a href="#about">Про нас</a></li>
+                <li><a href="#menu">Меню</a></li>
+                <li><a href="#benefits">Переваги</a></li>
+                <li><a href="#how-it-works">Як це працює</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+            </ul>
+
+            <a href="#menu" class="nav-button">
+                Наше меню
+            </a>
+
+            <button class="cart-trigger" type="button" aria-label="Відкрити кошик">
+                Кошик <span class="cart-count" aria-live="polite">0</span>
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main id="main-content">
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="hero-label">
+                    СВІЖО · ЗБАЛАНСОВАНО · ЩОДНЯ
+                </span>
+
+                <h1>
+                    Їж смачно.<br>
+                    <span>Живи збалансовано.</span>
+                </h1>
+
+                <p>
+                    Здорове харчування може бути простим.
+                    Свіжі інгредієнти, продумані страви
+                    та більше часу для себе.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#menu" class="hero-button">
+                        Відкрити меню
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <span class="hero-note">
+                        Свіжо. Смачно. Щодня.
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-image">
+
+                <img
+                    src="img/hero-v2.png"
+                    alt="Боул із куркою, рисом та свіжими овочами на кремовому тлі"
+                >
+
+                <div class="hero-image-caption">
+                    <span>01 — ВИБІР GREENBITE</span>
+                    <span>СВІЖІСТЬ У КОЖНІЙ СТРАВІ</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+
+            <div class="about-image">
+                <img src="img/chicken.jpg" alt="Свіжа страва GreenBite">
+            </div>
+
+            <div class="about-content">
+
+                <span class="section-label">НАША ІСТОРІЯ</span>
+
+                <h2>
+                    Їжа, яка робить
+                    <span>твоє життя кращим.</span>
+                </h2>
+
+                <p>
+                    GreenBite — сервіс доставки здорового харчування
+                    у Чернівцях. Ми створюємо смачні та збалансовані
+                    страви для людей, які цінують свій час,
+                    здоров'я та якісні продукти.
+                </p>
+
+                <p>
+                    Наша мета — зробити здорове харчування
+                    простим, доступним і приємним щодня.
+                </p>
+
+                <a href="#menu" class="about-button">
+                    Познайомитися з меню
+                    <span aria-hidden="true">→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENU SECTION -->
+        <section class="menu" id="menu">
+
+            <div class="menu-heading">
+
+                <span class="section-label">НАШЕ МЕНЮ</span>
+
+                <h2>
+                    Смак, який <span>надихає.</span>
+                </h2>
+
+                <p>
+                    Обирай свої улюблені страви та насолоджуйся
+                    збалансованим харчуванням щодня.
+                </p>
+
+            </div>
+
+
+            <div class="menu-filters" role="group" aria-label="Фільтр страв">
+                <button class="menu-filter is-active" type="button" data-filter="all" aria-pressed="true">Усі страви</button>
+                <button class="menu-filter" type="button" data-filter="main" aria-pressed="false">Основні страви</button>
+                <button class="menu-filter" type="button" data-filter="vegetarian" aria-pressed="false">Вегетаріанські</button>
+                <button class="menu-filter" type="button" data-filter="snack" aria-pressed="false">Перекуси</button>
+                <button class="menu-filter" type="button" data-filter="plan" aria-pressed="false">Комплексні пропозиції</button>
+            </div>
+            <p class="filter-empty" hidden>У цій категорії поки немає страв. Обери інший фільтр.</p>
+
+            <div class="menu-grid">
+
+                <article class="menu-card" data-category="main" data-product-id="chicken-power-bowl">
+
+                    <div class="menu-card-image">
+                        <img src="img/chicken.jpg" alt="Куряче філе, рис і свіжі овочі в боулі" loading="lazy">
+                    </div>
+
+                    <div class="menu-card-content">
+                        <span class="menu-category">ЗБАЛАНСОВАНИЙ ОБІД</span>
+                        <h3>Chicken Power Bowl</h3>
+                        <p>Куряче філе, рис і свіжі овочі.</p>
+                        <p class="menu-price"><strong>189 грн</strong><span>Ціна для прикладу</span></p>
+                        <button class="add-to-cart" type="button" data-action="add-to-cart">Додати до кошика</button>
+                    </div>
+
+                </article>
+
+
+                <article class="menu-card" data-category="vegetarian" data-product-id="veggie-fresh-box">
+
+                    <div class="menu-card-image">
+                        <img src="img/veggie.jpg" alt="Овочевий бокс із нутом, авокадо та зеленню" loading="lazy">
+                    </div>
+
+                    <div class="menu-card-content">
+                        <span class="menu-category">РОСЛИННА СТРАВА</span>
+                        <h3>Veggie Fresh Box</h3>
+                        <p>Нут, авокадо, свіжі овочі та зелень.</p>
+                        <p class="menu-price"><strong>169 грн</strong><span>Ціна для прикладу</span></p>
+                        <button class="add-to-cart" type="button" data-action="add-to-cart">Додати до кошика</button>
+                    </div>
+
+                </article>
+
+
+                <article class="menu-card" data-category="snack" data-product-id="fresh-fruit-box">
+
+                    <div class="menu-card-image">
+                        <img src="img/fruit.jpg" alt="Асорті зі свіжих сезонних фруктів" loading="lazy">
+                    </div>
+
+                    <div class="menu-card-content">
+                        <span class="menu-category">ЛЕГКИЙ ПЕРЕКУС</span>
+                        <h3>Fresh Fruit Box</h3>
+                        <p>Добірка соковитих сезонних фруктів.</p>
+                        <p class="menu-price"><strong>119 грн</strong><span>Ціна для прикладу</span></p>
+                        <button class="add-to-cart" type="button" data-action="add-to-cart">Додати до кошика</button>
+                    </div>
+
+                </article>
+
+
+                <article class="menu-card" data-category="plan" data-product-id="weekly-meal-plan">
+
+                    <div class="menu-card-image">
+                        <img src="img/weekly.jpg" alt="Набір контейнерів зі збалансованими обідами на тиждень" loading="lazy">
+                    </div>
+
+                    <div class="menu-card-content">
+                        <span class="menu-category">НАБІР НА ТИЖДЕНЬ</span>
+                        <h3>Weekly Meal Plan</h3>
+                        <p>Збалансовані обіди на весь робочий тиждень.</p>
+                        <p class="menu-price"><strong>699 грн</strong><span>Ціна для прикладу</span></p>
+                        <button class="add-to-cart" type="button" data-action="add-to-cart">Додати до кошика</button>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- BENEFITS SECTION -->
+        <section class="benefits" id="benefits">
+
+            <div class="benefits-top">
+
+                <span class="section-label">
+                    ПЕРЕВАГИ GREENBITE
+                </span>
+
+                <h2>
+                    Харчування, яке<br>
+                    працює на тебе.
+                </h2>
+
+                <p>
+                    Ми віримо, що турбота про себе починається
+                    з простих щоденних рішень.
+                </p>
+
+            </div>
+
+
+            <div class="benefits-grid">
+
+                <article class="benefit-card">
+
+                    <span class="benefit-number">01 / ЯКІСТЬ</span>
+
+                    <div class="benefit-symbol" aria-hidden="true">✳</div>
+
+                    <h3>
+                        Натуральність<br>
+                        у кожному інгредієнті.
+                    </h3>
+
+                    <p>
+                        Свіжі продукти, ретельний підбір
+                        інгредієнтів та увага до деталей.
+                    </p>
+
+                </article>
+
+                <article class="benefit-card">
+
+                    <span class="benefit-number">02 / БАЛАНС</span>
+
+                    <div class="benefit-symbol" aria-hidden="true">◒</div>
+
+                    <h3>
+                        Баланс без<br>
+                        зайвих обмежень.
+                    </h3>
+
+                    <p>
+                        Різноманітні страви, які поєднують
+                        смак і збалансований раціон.
+                    </p>
+
+                </article>
+
+
+                <article class="benefit-card">
+
+                    <span class="benefit-number">03 / ЗРУЧНІСТЬ</span>
+
+                    <div class="benefit-symbol" aria-hidden="true">↗</div>
+
+                    <h3>
+                        Більше часу<br>
+                        для важливого.
+                    </h3>
+
+                    <p>
+                        Зручна доставка дозволяє насолоджуватися
+                        їжею без зайвих турбот.
+                    </p>
+
+                </article>
+
+                <article class="benefit-card">
+
+                    <span class="benefit-number">04 / ТУРБОТА</span>
+
+                    <div class="benefit-symbol" aria-hidden="true">✳</div>
+
+                    <h3>
+                        Якість і турбота<br>
+                        в кожній деталі.
+                    </h3>
+
+                    <p>
+                        Готуємо уважно, дбайливо пакуємо
+                        та доставляємо з турботою.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+        <section class="how-it-works" id="how-it-works" aria-labelledby="how-it-works-title">
+
+            <div class="how-heading">
+                <span class="section-label">ТРИ ПРОСТІ КРОКИ</span>
+                <h2 id="how-it-works-title">Твій обід — <span>без зайвих турбот.</span></h2>
+                <p>Обирай страви, а про свіжість і зручність подбає GreenBite.</p>
+            </div>
+
+            <ol class="steps-grid">
+                <li class="step-card">
+                    <span class="step-number">01</span>
+                    <h3>Обери страви</h3>
+                    <p>Знайди у меню обід або перекус до смаку.</p>
+                </li>
+                <li class="step-card">
+                    <span class="step-number">02</span>
+                    <h3>Оформи замовлення</h3>
+                    <p>Залиш замовлення зручним для тебе способом.</p>
+                </li>
+                <li class="step-card">
+                    <span class="step-number">03</span>
+                    <h3>Отримай свіжу їжу</h3>
+                    <p>Насолоджуйся збалансованим обідом у Чернівцях.</p>
+                </li>
+            </ol>
+
+            <p class="demo-note">Цей сайт — навчальний макет; ціни та контакти наведені для прикладу.</p>
+        </section>
+
+
+        <!-- NOTEBOOKLM AUDIO OVERVIEW -->
+        <section class="audio-overview" id="audio-overview" aria-labelledby="audio-overview-title">
+            <div class="audio-overview-content">
+                <span class="section-label">АУДІОІСТОРІЯ GREENBITE</span>
+                <h2 id="audio-overview-title">Послухай про GreenBite</h2>
+                <p>Дізнайся більше про нашу ідею, меню та підхід до здорового харчування в аудіоогляді, створеному за допомогою NotebookLM</p>
+                <audio class="audio-player" controls preload="metadata" playsinline aria-label="Аудіоогляд GreenBite">
+                    <source src="audio/greenbite-overview.m4a" type="audio/mp4">
+                    Ваш браузер не підтримує відтворення аудіо. <a href="audio/greenbite-overview.m4a">Відкрити аудіофайл</a>.
+                </audio>
+            </div>
+        </section>
+
+
+        <!-- CONTACTS SECTION -->
+        <section class="contacts" id="contacts">
+
+            <div>
+
+                <span class="section-label">БУДЬМО НА ЗВ’ЯЗКУ</span>
+
+                <h2>
+                    Зробімо твій день
+                    <span>смачнішим.</span>
+                </h2>
+
+                <p>
+                    Маєш запитання або хочеш дізнатися
+                    більше про меню? Напиши нам.
+                </p>
+
+            </div>
+
+
+            <div class="contact-details">
+
+                <a href="mailto:greenbite@example.com">
+                    greenbite@example.com
+                </a>
+
+                <span>Instagram: @greenbite</span>
+
+                <span>Чернівці, Україна</span>
+
+                <small>
+                    Контактні дані демонстраційні
+                    та наведені для навчального проєкту.
+                </small>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#top" class="footer-brand" aria-label="GreenBite — на початок сторінки">
+            <img src="img/logo.png" alt="GreenBite — Їж смачно. Живи збалансовано">
+        </a>
+
+        <nav class="footer-nav" aria-label="Навігація у футері">
+            <a href="#about">Про нас</a>
+            <a href="#menu">Меню</a>
+            <a href="#benefits">Переваги</a>
+            <a href="#how-it-works">Як це працює</a>
+            <a href="#audio-overview">Аудіоогляд</a>
+            <a href="#contacts">Контакти</a>
+        </nav>
+
+        <p>
+            Їж смачно. Живи збалансовано.
+        </p>
+
+        <small>
+            © 2026 GreenBite. Навчальний проєкт.
+        </small>
+
+    </footer>
+
+    <div class="cart-backdrop" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true" tabindex="-1">
+        <div class="cart-heading">
+            <div><span class="section-label">GREENBITE</span><h2 id="cart-title">Твій кошик</h2></div>
+            <button class="cart-close" type="button" aria-label="Закрити кошик">×</button>
+        </div>
+        <p class="cart-empty">У кошику поки порожньо. Обери щось смачне з меню.</p>
+        <ul class="cart-items" aria-live="polite"></ul>
+        <div class="cart-summary">
+            <span>Разом</span><strong class="cart-total">0 грн</strong>
+        </div>
+        <button class="cart-clear" type="button">Очистити кошик</button>
+        <form class="checkout-form" novalidate>
+            <h3>Оформлення замовлення</h3>
+            <p class="checkout-demo">Демонстраційне оформлення: замовлення не надсилається.</p>
+            <label>Ім'я<input name="name" autocomplete="name" required></label>
+            <small class="field-error" data-error-for="name"></small>
+            <label>Номер телефону<input name="phone" type="tel" autocomplete="tel" placeholder="+380 00 000 00 00" required></label>
+            <small class="field-error" data-error-for="phone"></small>
+            <label>Адреса доставки<input name="address" autocomplete="street-address" required></label>
+            <small class="field-error" data-error-for="address"></small>
+            <label>Коментар до замовлення <span>(необов'язково)</span><textarea name="comment" rows="3"></textarea></label>
+            <div class="checkout-order-summary" aria-live="polite"></div>
+            <button class="checkout-submit" type="submit">Підтвердити демозамовлення</button>
+            <p class="checkout-result" role="status" aria-live="polite"></p>
+        </form>
+    </aside>
+
+    <button class="scroll-top" type="button" aria-label="Прокрутити на початок сторінки" hidden>↑</button>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
